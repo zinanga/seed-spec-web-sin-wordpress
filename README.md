@@ -65,7 +65,9 @@ Está en la propia spec, sección 11, y va en serio. Si tienes muchos editores c
 
 ## Contribuir
 
-Es una v0.3 y está pensada para modificarse. Si la usas y le cambias algo importante, abre un issue y cuéntalo. La siguiente versión será mejor.
+Es una v0.8 y está pensada para modificarse. Si la usas y le cambias algo importante, abre un issue y cuéntalo. La siguiente versión será mejor.
+
+En el [CHANGELOG](CHANGELOG.md) está lo que ha cambiado en cada versión y por qué.
 
 Lo que más ayuda: **cicatrices propias**. Si una regla te falló o te faltó una, eso es exactamente el material que hace útil este documento.
 

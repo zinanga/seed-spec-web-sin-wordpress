@@ -1,25 +1,51 @@
 # Seed spec — Una web sin WordPress
 
-Un contrato de trabajo para que tú y tu agente construyáis un sitio de contenido sin WordPress detrás, y podáis mantenerlo el año que viene.
+**La IA resolvió el día 1. El día 2 es esto.**
 
-**No es un boilerplate ni un tutorial.** Es un documento de reglas. Cada una lleva pegada la cicatriz que la puso, porque una norma sin su historia es una norma que el siguiente borra porque le estorba.
+Un stack que funciona y la lógica operativa que lo gobierna, para que tú y tu agente montéis un sitio de contenido sin WordPress detrás y podáis mantenerlo el año que viene.
+
+**No es un boilerplate ni un tutorial.** Es el stack con nombres y versiones, el contrato de comandos, las puertas de calidad y los límites de cada agente. Y cada regla lleva pegada la cicatriz que la puso, porque una norma sin su historia es una norma que el siguiente borra porque le estorba.
 
 Todo lo que hay aquí sale de construir y operar un sitio real, con sus fechas.
+
+## Qué lleva dentro
+
+- **El stack**, con versiones: Astro estático, contenido en Markdown y git, esquema Zod como contrato, Sveltia CMS como dashboard sin servidor, cabeceras y CSP declarativas, CI y auditoría semanal
+- **Cinco dependencias de producción.** Ese número es el argumento entero
+- **El contrato de comandos**: la puerta completa en un `npm run validar`
+- **Seis puertas de calidad**, y por qué una de ellas se aprendió en vez de diseñarse
+- **Cuatro agentes con límite duro escrito**, cada auditor casado con un solo script y prohibido de estimar
+- **El árbol de archivos y el orden de arranque**, para que el agente no improvise la estructura
+- **Seguridad con modelo de amenaza real**: aquí no atacan la web, atacan la tubería que la construye. Token de alcance mínimo, rama protegida, CI endurecida y recuperación en veinte minutos
+- **Lo que firmas al entrar** y **cuándo NO usar esto**
+- **Todas las cifras con fuente y fecha**, porque la regla 1 del documento se aplica al documento
 
 ---
 
 ## Empezar
 
-1. Pulsa **Use this template** arriba, o copia [`SPEC.md`](SPEC.md) a la raíz de tu proyecto.
-2. Abre tu agente en la carpeta del proyecto y pégale esto:
+1. Pulsa **Use this template** arriba, o copia los tres archivos a la raíz de tu proyecto.
+2. **Rellena [`DESIGN.md`](DESIGN.md)**, que es lo único variable de un proyecto a otro: qué es el sitio, qué se publica, la voz, los colores y sus roles, y los terceros permitidos.
+3. Abre tu agente en la carpeta del proyecto y pégale esto:
 
 ```
-Lee SPEC.md y respétalo en todo lo que hagas.
+Lee SPEC.md y DESIGN.md de este proyecto y respétalos en todo lo que hagas.
+SPEC.md decide el cómo y no se discute. DESIGN.md decide el qué.
 Antes de escribir nada, dime qué vas a hacer y qué archivos vas a tocar.
 Si algo de lo que te pido contradice la spec, párate y dímelo en vez de decidir por tu cuenta.
 ```
 
-3. Empieza tu propio `DECISIONES.md`. Hay una plantilla en [`DECISIONES.md`](DECISIONES.md).
+4. Apunta tu primera decisión en [`DECISIONES.md`](DECISIONES.md).
+
+## Los tres archivos
+
+| Archivo | Quién lo decide | Qué contiene |
+|---|---|---|
+| `SPEC.md` | Ya está decidido | El stack, cómo se conectan las piezas, los comandos, las puertas, los límites de cada agente |
+| `DESIGN.md` | **Tú, antes de empezar** | Qué es el sitio, qué se publica, la voz, la identidad, los terceros |
+| `DECISIONES.md` | Se va llenando | Cada decisión con su fecha, y las lecciones cuando algo se rompe |
+
+El reparto es el punto entero: **el agente no elige stack, no inventa cómo se conectan las piezas y no rellena huecos**. Lo que no está decidido lo pregunta, una vez y corto.
 
 ---
 
